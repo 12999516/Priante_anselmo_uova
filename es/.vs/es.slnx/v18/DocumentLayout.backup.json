@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sebas\\Desktop\\nasc_uova\\es\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59C22E5A-B88D-5CAE-7884-DC5310C7F86E}|es\\es.csproj|c:\\users\\sebas\\desktop\\nasc_uova\\es\\es\\canselmo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C22E5A-B88D-5CAE-7884-DC5310C7F86E}|es\\es.csproj|solutionrelative:es\\canselmo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C22E5A-B88D-5CAE-7884-DC5310C7F86E}|es\\es.csproj|c:\\users\\sebas\\desktop\\nasc_uova\\es\\es\\fabbrica_di_uova.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C22E5A-B88D-5CAE-7884-DC5310C7F86E}|es\\es.csproj|solutionrelative:es\\fabbrica_di_uova.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C22E5A-B88D-5CAE-7884-DC5310C7F86E}|es\\es.csproj|c:\\users\\sebas\\desktop\\nasc_uova\\es\\es\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C22E5A-B88D-5CAE-7884-DC5310C7F86E}|es\\es.csproj|solutionrelative:es\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C22E5A-B88D-5CAE-7884-DC5310C7F86E}|es\\es.csproj|c:\\users\\sebas\\desktop\\nasc_uova\\es\\es\\cuovo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C22E5A-B88D-5CAE-7884-DC5310C7F86E}|es\\es.csproj|solutionrelative:es\\cuovo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Canselmo.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Desktop\\nasc_uova\\es\\es\\Canselmo.cs",
+              "RelativeDocumentMoniker": "es\\Canselmo.cs",
+              "ToolTip": "C:\\Users\\sebas\\Desktop\\nasc_uova\\es\\es\\Canselmo.cs",
+              "RelativeToolTip": "es\\Canselmo.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T10:20:29.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "fabbrica_di_uova.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Desktop\\nasc_uova\\es\\es\\fabbrica_di_uova.cs",
+              "RelativeDocumentMoniker": "es\\fabbrica_di_uova.cs",
+              "ToolTip": "C:\\Users\\sebas\\Desktop\\nasc_uova\\es\\es\\fabbrica_di_uova.cs",
+              "RelativeToolTip": "es\\fabbrica_di_uova.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAADwv1YAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T09:19:01.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cuovo.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Desktop\\nasc_uova\\es\\es\\Cuovo.cs",
+              "RelativeDocumentMoniker": "es\\Cuovo.cs",
+              "ToolTip": "C:\\Users\\sebas\\Desktop\\nasc_uova\\es\\es\\Cuovo.cs",
+              "RelativeToolTip": "es\\Cuovo.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA4wB0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T09:11:25.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Desktop\\nasc_uova\\es\\es\\Program.cs",
+              "RelativeDocumentMoniker": "es\\Program.cs",
+              "ToolTip": "C:\\Users\\sebas\\Desktop\\nasc_uova\\es\\es\\Program.cs",
+              "RelativeToolTip": "es\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T09:08:32.404Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
