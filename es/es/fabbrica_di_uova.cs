@@ -33,11 +33,6 @@ namespace es
             this.sems = sems;
         }
 
-        private async Task entra()
-        {
-            await sems.WaitAsync();
-        }
-
         private void repaint(Cuovo uovodaridipingere)
         {
             string color1 = uovodaridipingere.dimmicolore1();
@@ -83,7 +78,7 @@ namespace es
                 }
 
                 sems.Release();
-                await Task.Delay(50); // Small delay to avoid tight loop
+                await Task.Delay(50);
             }
         }
     }

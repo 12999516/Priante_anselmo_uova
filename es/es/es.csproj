@@ -9,10 +9,10 @@
 
   <ItemGroup>
     <Reference Include="libreria_coda">
-      <HintPath>..\..\..\scuola\queue\libreria_coda\libreria_coda\bin\Debug\net10.0\libreria_coda.dll</HintPath>
+      <HintPath>..\..\..\..\scuola\queue\libreria_coda\libreria_coda\bin\Debug\net10.0\libreria_coda.dll</HintPath>
     </Reference>
     <Reference Include="libreria_stack">
-      <HintPath>..\..\..\scuola\queue\libreria_stack\libreria_stack\bin\Debug\net10.0\libreria_stack.dll</HintPath>
+      <HintPath>..\..\..\..\scuola\queue\libreria_stack\libreria_stack\bin\Debug\net10.0\libreria_stack.dll</HintPath>
     </Reference>
   </ItemGroup>
 

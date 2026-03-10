@@ -47,7 +47,7 @@ namespace es
 
                     if (lstcl1 == null || lstcl2 == null)
                     {
-                        WriteLine($"L'uovo con colori {uovodaimballare.dimmicolore1()} e {uovodaimballare.dimmicolore2()} viene nascosto nel prato (Primo uovo)");
+                        WriteLine($"L'uovo con colori {uovodaimballare.dimmicolore1()} e {uovodaimballare.dimmicolore2()} viene nascosto nel prato");
                         lstcl1 = uovodaimballare.dimmicolore1();
                         lstcl2 = uovodaimballare.dimmicolore2();
                         codaprato.enqueue(uovodaimballare);
@@ -56,7 +56,7 @@ namespace es
                     else if (lstcl1 == uovodaimballare.dimmicolore1() || lstcl2 == uovodaimballare.dimmicolore2() || 
                              lstcl1 == uovodaimballare.dimmicolore2() || lstcl2 == uovodaimballare.dimmicolore1())
                     {
-                        WriteLine($"L'uovo con colori {uovodaimballare.dimmicolore1()} e {uovodaimballare.dimmicolore2()} viene nascosto nel prato (Match con {lstcl1}/{lstcl2})");
+                        WriteLine($"L'uovo con colori {uovodaimballare.dimmicolore1()} e {uovodaimballare.dimmicolore2()} viene nascosto nel prato");
                         lstcl1 = uovodaimballare.dimmicolore1();
                         lstcl2 = uovodaimballare.dimmicolore2();
                         codaprato.enqueue(uovodaimballare);
